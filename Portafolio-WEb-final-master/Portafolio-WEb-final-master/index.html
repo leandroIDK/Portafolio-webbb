@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leandro - Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="portfolio-container">
+        <!-- Vertical Navbar -->
+        <nav class="vertical-navbar">
+            <div class="nav-content">
+                <h2 class="nav-title">Mi Portafolio</h2>
+                <ul class="nav-menu">
+                    <li><button class="nav-item active" onclick="showSection('inicio')">Inicio</button></li>
+                    <li><button class="nav-item" onclick="showSection('sobre-mi')">Sobre Mí</button></li>
+                    <li><button class="nav-item" onclick="showSection('proyectos')">Proyectos</button></li>
+                    <li><button class="nav-item" onclick="showSection('habilidades')">Habilidades</button></li>
+                    <li><button class="nav-item" onclick="showSection('contacto')">Contacto</button></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Inicio Section -->
+            <section id="inicio" class="section active">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Hola soy <span class="accent-text">Leandro</span>
+                    </h1>
+                    <p class="hero-description">
+                        Apasionado por la tecnología y el desarrollo de soluciones innovadoras. 
+                        Especializado en desarrollo web, análisis de datos y creación de experiencias digitales únicas.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="showSection('proyectos')">Ver Proyectos</button>
+                        <button class="btn-outline" onclick="showSection('contacto')">Contactar</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Agregando todas las secciones directamente en el HTML -->
+            <!-- Sobre Mí Section -->
+            <section id="sobre-mi" class="section">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">Sobre Mí</h2>
+                        <p class="about-description">
+                            Soy un ingeniero de sistemas apasionado por la tecnología y la innovación. 
+                            Con experiencia en desarrollo web, programación y diseño de sistemas, 
+                            me especializo en crear soluciones eficientes y escalables.
+                        </p>
+                        <p class="about-description">
+                            Mi enfoque se centra en combinar creatividad con funcionalidad, 
+                            siempre buscando las mejores prácticas y tecnologías emergentes 
+                            para entregar productos de alta calidad.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Años de Experiencia</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Proyectos Completados</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="img/professional-software-engineer-portrait-in-space-t.jpg" alt="Leandro - Ingeniero de Sistemas" class="profile-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Proyectos Section -->
+            <section id="proyectos" class="section">
+                <div class="projects-content">
+                    <h2 class="section-title">Mis Proyectos</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <img src="img/elegant-beauty-salon-website-with-modern-design.jpg" alt="Yudit Salon Website" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Yudit Salon</h3>
+                                <p class="project-description">
+                                    Página web moderna y elegante para salón de belleza con sistema de citas online, 
+                                    galería de servicios y diseño responsive.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">PHP</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <img src="img/space-ship-video-game-with-futuristic-spacecraft-i.jpg" alt="Space Ship Game" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Nave Espacial</h3>
+                                <p class="project-description">
+                                    Videojuego de acción espacial desarrollado en Unreal Engine con mecánicas de combate, 
+                                    exploración y sistema de mejoras para la nave.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Unreal Engine</span>
+                                    <span class="tech-tag">C++</span>
+                                    <span class="tech-tag">Blueprint</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <img src="img/industrial-machinery-sales-management-system-inter.jpg" alt="Casalu Sales System" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Sistema Casalu</h3>
+                                <p class="project-description">
+                                    Sistema integral de gestión de ventas para empresa de maquinarias industriales 
+                                    con control de inventario, facturación y reportes.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">Spring Boot</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Habilidades Section -->
+            <section id="habilidades" class="section">
+                <div class="skills-content">
+                    <h2 class="section-title">Mis Habilidades</h2>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">CSS</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML & CSS</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Unreal Engine</span>
+                                <span class="skill-percentage">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contacto Section -->
+            <section id="contacto" class="section">
+                <div class="contact-content">
+                    <h2 class="section-title">Contacto</h2>
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h3 class="contact-subtitle">¡Hablemos!</h3>
+                            <p class="contact-description">
+                                ¿Tienes un proyecto en mente? Me encantaría escuchar tus ideas 
+                                y ayudarte a convertirlas en realidad.
+                            </p>
+                            
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <i data-lucide="mail" class="contact-icon"></i>
+                                    <div class="contact-text">
+                                        <span class="contact-label">Email</span>
+                                        <span class="contact-value">leandrocamaren@gmail.com</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <i data-lucide="phone" class="contact-icon"></i>
+                                    <div class="contact-text">
+                                        <span class="contact-label">Teléfono</span>
+                                        <span class="contact-value">985333340</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <i data-lucide="map-pin" class="contact-icon"></i>
+                                    <div class="contact-text">
+                                        <span class="contact-label">Ubicación</span>
+                                        <span class="contact-value">Perú</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
